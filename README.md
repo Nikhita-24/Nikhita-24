@@ -12,7 +12,6 @@
 
 ### Currently Learning
 - Data Structures & Algorithms
-- Linux & DevOps
 - Open Source Contribution
 
 ### Connect with me
