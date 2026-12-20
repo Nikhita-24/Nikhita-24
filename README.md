@@ -16,5 +16,4 @@
 - Open Source Contribution
 
 ### Connect with me
-- GitHub: [@Nikhita-24](https://github.com/Nikhita-24)
 - Gmail: [@Nikhita](nikhita.r.bhat24@gmail.com)
