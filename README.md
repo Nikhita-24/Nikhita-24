@@ -7,11 +7,12 @@
 ### Languages & Tools
 - Python
 - C
-- HTML, CSS, JavaScript
+- HTML
 - Git & GitHub
 
 ### Currently Learning
 - Data Structures & Algorithms
+- CSS and JavaScript
 - Open Source Contribution
 
 ### Connect with me
